@@ -1,0 +1,5 @@
+{
+  "name": "Michel Cona - Feuilles d'Heures",
+  "description": "Système de gestion de feuilles d'heures pour entreprise du bâtiment, reproduisant fidèlement le modèle papier avec gestion stricte des droits salariés/admin.",
+  "requestFramePermissions": []
+}
